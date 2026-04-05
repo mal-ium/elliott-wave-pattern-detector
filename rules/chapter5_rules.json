@@ -1,0 +1,332 @@
+{
+  "chapter": "Chapter 5",
+  "total_rules": 5,
+  "total_guidelines": 20,
+  "rules": [
+    {
+      "id": "ch5_guideline_001",
+      "rule_type": "guideline",
+      "wave_type": null,
+      "title": "Fractal Nature of Market Patterns",
+      "condition": "When observing market charts at different time scales (e.g., hourly vs. yearly).",
+      "constraint": "The same wave patterns appear at all degrees of trend.",
+      "detail": "The patterns of movement that show up in small waves, using hourly plots, show up in large waves, using yearly plots. At each degree, the form is constant.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch5_guideline_002",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Commodity Prices Precede Stock Prices",
+      "condition": "When analyzing long-term trends.",
+      "constraint": "Trends in commodity prices have tended to precede similar trends in stock prices, often by about a decade.",
+      "detail": "This is an inter-market observation used to align long-term wave counts between different asset classes.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 6
+      }
+    },
+    {
+      "id": "ch5_guideline_003",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Impulse Wave Channeling",
+      "condition": "During an impulse wave.",
+      "constraint": "A trend channel can be constructed where the baseline connects the lows of waves two and four, and the upper parallel connects the peaks of waves one and three.",
+      "detail": "The text notes a channel baseline connecting 'several important Cycle and Supercycle wave lows' and the upper parallel connecting 'the peaks of several advancing waves'.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_guideline_004",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Guideline of Alternation",
+      "condition": "In a five-wave sequence, when comparing wave two and wave four.",
+      "constraint": "The corrective patterns of wave two and wave four will alternate in form. If one is a sharp correction (like a zigzag), the other will be a sideways correction (like a flat or triangle).",
+      "detail": "The text gives an example: 'Wave (II) is a flat, which neatly predicts a zigzag or triangle for wave (IV), by rule of alternation.' Another example is on p.10: 'Wave @ is a flat, alternating with a zigzag, wave @.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_rule_001",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave Subdivision",
+      "condition": "For a wave to be classified as an impulse wave.",
+      "constraint": "It must subdivide into five subwaves.",
+      "detail": "The text refers to Wave (III) which 'can easily be subdivided into the necessary five subwaves'.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_guideline_005",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Triangle in Fourth Wave Position",
+      "condition": "When a triangle pattern appears within a larger impulse wave.",
+      "constraint": "It characteristically appears in the fourth wave position.",
+      "detail": "The text notes an 'expanding triangle characteristically in the fourth wave position' within wave (III).",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_guideline_006",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Wave Four Retracement Depth",
+      "condition": "After wave three has completed.",
+      "constraint": "Wave four often terminates within the price area of the fourth wave of one lesser degree.",
+      "detail": "The text states, 'Wave (IV), from 1929 to 1932, terminates within the area of the fourth wave of lesser degree.' This is also mentioned on p.11.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_guideline_007",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Third Wave Characteristics",
+      "condition": "During the third wave of an impulse.",
+      "constraint": "The third subwave is often the most powerful and dynamic part of the sequence, sometimes including a crash in a bear market.",
+      "detail": "The text notes that within the wave 'a' decline of 1929, 'the third subwave, in characteristic fashion, included the Wall Street crash of October 29, 1929'.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_guideline_008",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Retracement",
+      "condition": "During a zigzag (5-3-5) correction.",
+      "constraint": "Wave B typically retraces a portion of wave A, such as 50%.",
+      "detail": "The text describes the 1930 rally as wave b, which retraced 'approximately 50%' of wave a.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_guideline_009",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave C vs. Wave A Relationship",
+      "condition": "In a zigzag correction.",
+      "constraint": "Wave C is often related to Wave A by a Fibonacci ratio, such as 1.0, 1.618, or in this case, 1.382.",
+      "detail": "The text notes that wave c from 1930-1932 was 'about 1.382 times the length of wave a.' This is also mentioned on p.9.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch5_rule_002",
+      "rule_type": "rule",
+      "wave_type": "zigzag",
+      "title": "Zigzag Structure (5-3-5)",
+      "condition": "For a correction to be classified as a zigzag.",
+      "constraint": "It must subdivide into a 5-3-5 sequence (five waves for A, three for B, five for C).",
+      "detail": "The text describes the 1929-1932 decline as 'a fine specimen of a 5-3-5 zigzag decline'.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch5_guideline_010",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Guideline of Proportion",
+      "condition": "When analyzing a corrective pattern.",
+      "constraint": "The subwaves of a correction should have a reasonable proportion to one another.",
+      "detail": "The text argues against a flat correction interpretation because 'wave c is way out of proportion to the smaller a and b waves'.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch5_guideline_011",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Fifth Wave Channel Throw-over",
+      "condition": "At the end of an impulse wave that is contained within a parallel channel.",
+      "constraint": "The fifth wave often terminates by briefly pushing through the upper trendline of the channel.",
+      "detail": "The text mentions this characteristic when arguing against a B-wave interpretation of the 1929 peak: '...terminates through the upper trendline, as a fifth wave often does.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch5_guideline_012",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Wave Equality (Post-Extension)",
+      "condition": "In an impulse wave where wave three is an extension.",
+      "constraint": "Wave five will often be approximately equal to wave one in price and/or time.",
+      "detail": "The text states, 'since wave (III) was an extension, wave (V) should be approximately equal to wave (I) in terms of time and percentage magnitude.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch5_guideline_013",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Fifth Wave Extension Measurement",
+      "condition": "When the fifth wave of an impulse extends.",
+      "constraint": "The extended fifth wave often travels 1.618 times the distance covered from the beginning of wave one to the top of wave three.",
+      "detail": "In the 1932-1937 wave, 'the extended fifth wave travels 1.618 times the distance of the first through third waves.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 10
+      }
+    },
+    {
+      "id": "ch5_guideline_014",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave A Price Damage",
+      "condition": "In a zigzag correction.",
+      "constraint": "Most of the price damage often occurs in wave A.",
+      "detail": "In the 1937-1942 correction, 'Most of the price damage occurs in wave @.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 10
+      }
+    },
+    {
+      "id": "ch5_rule_003",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Rule of No Overlap",
+      "condition": "In an impulse wave.",
+      "constraint": "The bottom of wave four must not enter the price territory of the top of wave one.",
+      "detail": "The text explicitly calls this one of 'Elliott's basic rules' when dismissing a potential count where 'the first wave is then overlapped by the fourth'. It is also mentioned on p.10.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch5_guideline_015",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Relationship of Non-Extended Waves",
+      "condition": "In an impulse wave where one wave (e.g., wave 3) is extended.",
+      "constraint": "The other two motive subwaves (e.g., 1 and 5) tend toward equality or a Fibonacci relationship, such as 0.618.",
+      "detail": "The text notes that subwaves (1) and (5) of Wave III 'are related by the Fibonacci ratio in terms of percentage advance (129% and 80% respectively, where 80 = 129 x .618), as is often the case between two non-extended waves.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch5_guideline_016",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Triangle Thrust Measurement",
+      "condition": "After a triangle completes.",
+      "constraint": "The subsequent thrust often travels a distance approximately equal to the widest part of the triangle.",
+      "detail": "A triangle interpretation 'might suggest a lower objective, where wave V would trace an advance approximately as long as the widest part of the triangle.'",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch5_rule_004",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Wave Three Not Shortest Rule",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave three is never the shortest of the three actionary waves (1, 3, and 5).",
+      "detail": "A potential count is rejected because 'the supposed third subwave is too short'.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch5_rule_005",
+      "rule_type": "rule",
+      "wave_type": "corrective",
+      "title": "Corrective Wave Identification",
+      "condition": "If a market move violates the rules of an impulse wave.",
+      "constraint": "It must be a corrective wave (e.g., an A-B-C).",
+      "detail": "After noting violations of impulse wave rules, the text concludes, 'It is clearly an A-B-C decline.' This is a fundamental principle of wave analysis.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 11
+      }
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": null,
+      "title": "Fibonacci Relationships in Time and Magnitude",
+      "condition": "When measuring the duration (time) and magnitude (percentage change) of a significant market move.",
+      "constraint": "The duration and/or percentage change often approximate Fibonacci numbers.",
+      "detail": "Example: The 1929-1932 bear market lasted 3 years (a Fibonacci number) and resulted in an 89% drop in stock prices (a Fibonacci number).",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 8
+      },
+      "id": "ch5_guideline_017"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Wave One Retracement of Prior Bear Market",
+      "condition": "At the beginning of a new bull market, following a significant bear market.",
+      "constraint": "The first impulse wave (Wave I) often retraces a Fibonacci proportion, such as .618, of the entire preceding bear market.",
+      "detail": "Example: The 1932-1937 Wave I retraced .618 of the 1928/1930-1932 decline.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 10
+      },
+      "id": "ch5_guideline_018"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Definition of an Extension",
+      "condition": "Within an impulse wave (waves 1, 3, or 5).",
+      "constraint": "One of the motive subwaves (1, 3, or 5) can be an 'extension,' which is an elongated impulse with exaggerated subdivisions that travels an abnormally long distance compared to the other two motive waves.",
+      "detail": "Example: Wave III from 1942 to 1965(6) was an extension, during which the Dow rose nearly 1000%.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 10
+      },
+      "id": "ch5_guideline_019"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "combination",
+      "title": "Double Three Corrective Pattern",
+      "condition": "When identifying a complex corrective wave.",
+      "constraint": "A 'double three' is a valid type of corrective pattern.",
+      "detail": "The text identifies a 'double three' as a possible interpretation for the Cycle wave IV correction from 1966 to 1974, presenting it as an alternative to an expanding triangle.",
+      "source": {
+        "chapter": "Chapter 5",
+        "page": 11
+      },
+      "id": "ch5_guideline_020"
+    }
+  ]
+}

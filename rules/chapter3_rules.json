@@ -1,0 +1,306 @@
+{
+  "chapter": "Chapter 3",
+  "total_rules": 5,
+  "total_guidelines": 18,
+  "rules": [
+    {
+      "id": "ch3_guideline_001",
+      "rule_type": "guideline",
+      "wave_type": null,
+      "title": "Wave Counts Reflect Fibonacci Sequence",
+      "condition": "When counting the total number of waves in a complete market cycle at increasing degrees of complexity.",
+      "constraint": "The total number of waves will correspond to numbers in the Fibonacci sequence (1, 2, 3, 5, 8, 13, 21, 34, etc.).",
+      "detail": "The essential structure of the market generates the complete Fibonacci sequence as wave degrees are added. For example, a full cycle has 8 waves (5 up, 3 down), the next degree has 34 waves (21 up, 13 down), and so on.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch3_guideline_002",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Successive Waves Relate by .618",
+      "condition": "When analyzing the price relationship between successive waves, particularly in spiraling formations.",
+      "constraint": "Each wave relates to the previous wave by approximately .618.",
+      "detail": "This is presented in the context of the Golden Spiral. The text provides examples from the 1930-1942 market and a 1977 symmetrical triangle where successive price swings approximate a .618 relationship.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch3_guideline_003",
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Market Progression Forms a Logarithmic Spiral",
+      "condition": "When plotting the idealized progression of the stock market over long periods.",
+      "constraint": "The top of each successive wave of higher degree serves as a touch point for an exponential expansion, forming a logarithmic spiral.",
+      "detail": "This is an idealized concept illustrated in Figure 3-13, linking the five-wave advance to a natural growth pattern.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch3_guideline_004",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The One Basic Form",
+      "condition": "When defining the fundamental pattern of market progress.",
+      "constraint": "There is one basic form: the five-wave sequence.",
+      "detail": "This is presented as the foundational building block of the entire Wave Principle.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_guideline_005",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Two Modes of Waves",
+      "condition": "When classifying any wave pattern.",
+      "constraint": "Waves can be classified into one of two modes: motive (numbered) and corrective (lettered).",
+      "detail": "Motive waves subdivide into the cardinal class of waves, and corrective waves subdivide into the consonant class of waves.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_guideline_006",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Three Orders of Simple Patterns",
+      "condition": "When classifying simple wave patterns.",
+      "constraint": "Simple patterns belong to one of three orders: fives, threes, and triangles.",
+      "detail": "Triangles are noted as having characteristics of both fives and threes.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_guideline_007",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Five Families of Simple Patterns",
+      "condition": "When identifying a specific type of simple wave pattern.",
+      "constraint": "Simple patterns belong to one of five families: impulse, diagonal, zigzag, flat, and triangle.",
+      "detail": "This represents a primary level of pattern identification within the Elliott Wave Principle.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_guideline_008",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Thirteen Variations of Simple Patterns",
+      "condition": "When identifying a specific variation of a simple pattern.",
+      "constraint": "There are 13 specific variations of simple patterns listed: impulse, ending diagonal, leading diagonal, zigzag, double zigzag, triple zigzag, regular flat, expanded flat, running flat, contracting triangle, barrier triangle, expanding triangle, and running triangle.",
+      "detail": "This list provides a detailed breakdown of pattern variations to fit a Fibonacci number progression.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_guideline_009",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "The Two Groups of Corrective Waves",
+      "condition": "When classifying corrective patterns.",
+      "constraint": "The corrective mode has two groups: simple and combined.",
+      "detail": "This distinguishes between single corrective patterns (like a zigzag or flat) and combinations of them (like a double or triple three).",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_rule_001",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "One Triangle per Combination",
+      "condition": "When identifying a corrective combination (a double or triple three).",
+      "constraint": "The combination can contain a maximum of one triangle.",
+      "detail": "This is a key structural rule for forming valid combination patterns.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_rule_002",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "One Zigzag per Combination",
+      "condition": "When identifying one of the 8 families of corrective combinations listed in the text.",
+      "constraint": "The combination can contain a maximum of one zigzag.",
+      "detail": "This rule is stated in the specific context of deriving 8 families of combinations (e.g., zig/flat, flat/tri). It distinguishes these mixed combinations from the separate pattern category of 'double zigzag' or 'triple zigzag'.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch3_guideline_010",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Additive Sequences Approach Phi",
+      "condition": "When creating an additive sequence by summing the two preceding numbers, regardless of the starting numbers.",
+      "constraint": "The ratio between adjacent terms in the sequence will always approach the limit phi (~1.618 or .618).",
+      "detail": "This mathematical property is presented to argue that the Fibonacci ratio is a fundamental law of geometric progression, more crucial than the specific numbers of the Fibonacci sequence itself.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 31
+      }
+    },
+    {
+      "id": "ch3_guideline_011",
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Three Steps Forward, Two Steps Back",
+      "condition": "When observing the general nature of market progress.",
+      "constraint": "Progress takes place in a 'three steps forward, two steps back' fashion.",
+      "detail": "This is a metaphorical description of the 5-wave motive structure (three impulse waves in the direction of the trend, two corrective waves against it), which the text describes as a form that nature prefers.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 31
+      }
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": null,
+      "title": "Primary Fibonacci Ratios in the Sequence",
+      "condition": "When analyzing the ratio between numbers in the Fibonacci sequence.",
+      "constraint": "The ratio of any number to the next higher is approximately .618, and to the next lower is approximately 1.618. The ratio between alternate numbers is approximately .382, and its inverse is approximately 2.618.",
+      "detail": "These ratios (.382, .618, 1.618, 2.618) are fundamental to Fibonacci relationships found in market patterns.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 6
+      },
+      "id": "ch3_guideline_012"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Number 5 and its Relation to Phi",
+      "condition": "When considering the mathematical basis of the Wave Principle.",
+      "constraint": "The number 5 is the most important number in the Wave Principle, and its square root is a mathematical key to phi.",
+      "detail": "This links the 5-wave basic pattern to the Golden Ratio (phi), which governs growth patterns.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 10
+      },
+      "id": "ch3_guideline_013"
+    },
+    {
+      "rule_type": "rule",
+      "wave_type": null,
+      "title": "Definition of the Golden Section",
+      "condition": "When dividing a length into the Golden Section.",
+      "constraint": "The ratio between the smaller part and the larger part must be equivalent to the ratio between the larger part and the whole. This ratio is always .618.",
+      "detail": "This geometric proportion is considered a key to understanding the physics of the cosmos and is foundational to the Wave Principle's mathematical basis.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 11
+      },
+      "id": "ch3_rule_003"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Golden Spiral Proportionality",
+      "condition": "When analyzing the geometric properties of a Golden Spiral, which models market progression.",
+      "constraint": "The ratio of the length of any arc to its diameter is 1.618. The diameter and radius are related by 1.618 to the diameter and radius 90 degrees away.",
+      "detail": "The Golden Spiral is a logarithmic spiral that represents orderly progression and growth, serving as an idealized model for market advancement.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 15
+      },
+      "id": "ch3_guideline_014"
+    },
+    {
+      "rule_type": "rule",
+      "wave_type": null,
+      "title": "Fibonacci Sequence Additive Property",
+      "condition": "When constructing the Fibonacci sequence.",
+      "constraint": "The sum of any two adjacent numbers in the sequence forms the next higher number in the sequence (e.g., 1+1=2, 1+2=3, 2+3=5).",
+      "detail": "This is the fundamental additive property that generates the entire Fibonacci sequence.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 5
+      },
+      "id": "ch3_rule_004"
+    },
+    {
+      "rule_type": "rule",
+      "wave_type": null,
+      "title": "Sum of Ten Fibonacci Numbers",
+      "condition": "When summing any ten consecutive numbers in the Fibonacci sequence.",
+      "constraint": "The sum is always divisible by 11.",
+      "detail": "This is one of several mathematical properties of the Fibonacci sequence.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 8
+      },
+      "id": "ch3_rule_005"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Three Groups of Waves",
+      "condition": "When classifying all wave patterns into fundamental groups.",
+      "constraint": "There are a total of three groups of waves: motive, simple corrective, and combined corrective.",
+      "detail": "This expands on the two modes (motive and corrective) by splitting the corrective mode into its two groups (simple and combined).",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      },
+      "id": "ch3_guideline_015"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "The Five Orders of Patterns",
+      "condition": "When classifying all wave patterns by order.",
+      "constraint": "There are a total of five orders of patterns: the three simple orders (fives, threes, triangles) plus the two orders of corrective combinations (double correction and triple correction).",
+      "detail": "This continues the Fibonacci-based hierarchy of pattern complexity (1 form, 2 modes, 3 groups, 5 orders).",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      },
+      "id": "ch3_guideline_016"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "combination",
+      "title": "The Eight Families of Corrective Combinations",
+      "condition": "When identifying a specific type of corrective combination pattern.",
+      "constraint": "There are 8 families of corrective combinations: zig/flat, zig/tri, flat/flat, flat/tri, zig/flat/flat, zig/flat/tri, flat/flat/flat, and flat/flat/tri.",
+      "detail": "These 8 families, when added to the 5 families of simple patterns, bring the total number of families to 13, continuing the Fibonacci sequence.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 29
+      },
+      "id": "ch3_guideline_017"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Nature of Market Progress",
+      "condition": "When defining the fundamental nature of market progress under the Wave Principle.",
+      "constraint": "Market progress does not occur in a straight line, does not occur randomly, and does not occur cyclically.",
+      "detail": "This principle contrasts the Wave Principle with other models of market behavior and sets the stage for its 'three steps forward, two steps back' fractal structure.",
+      "source": {
+        "chapter": "Chapter 3: Historical and Mathematical Background",
+        "page": 31
+      },
+      "id": "ch3_guideline_018"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "chapter": "Chapter 6",
+  "total_rules": 0,
+  "total_guidelines": 19,
+  "rules": [
+    {
+      "id": "ch6_guideline_001",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "EWP Applicability to Individual Stocks",
+      "condition": "When applying the Wave Principle to individual stocks.",
+      "constraint": "The wave count for many issues is often too fuzzy to be of great practical value.",
+      "detail": "The Wave Principle reflects mass psychology, which is clearer in market averages. The unique circumstances of individual companies can obscure or cancel out the wave patterns.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 1
+      }
+    },
+    {
+      "id": "ch6_guideline_002",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Stock Type Conformance to Averages",
+      "condition": "When analyzing closed-end investment company stocks or stocks of large cyclical corporations.",
+      "constraint": "They tend to conform to the patterns of the market averages more closely than most other stocks.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch6_guideline_003",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Clearest Patterns in Growth Stocks",
+      "condition": "When analyzing emerging growth stocks.",
+      "constraint": "They tend to create the clearest individual Elliott wave patterns.",
+      "detail": "This is attributed to the strong investor emotion that accompanies their progress.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch6_guideline_004",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Selective Analysis of Individual Stocks",
+      "condition": "When considering Elliott Wave analysis for an individual stock.",
+      "constraint": "Avoid trying to analyze it on an Elliott basis unless a clear, unmistakable wave pattern unfolds.",
+      "detail": "If a clear pattern does emerge, decisive action should be taken, regardless of the wave count for the market as a whole.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch6_guideline_005",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Overlapping Markets in Commodities",
+      "condition": "When analyzing commodity markets.",
+      "constraint": "Primary bull and bear markets at times overlap each other.",
+      "detail": "A complete five-wave bull market in a commodity might fail to take it to a new all-time high, suggesting the peak observable degree may be Primary or Cycle.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 5
+      }
+    },
+    {
+      "id": "ch6_guideline_006",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Fifth Wave Extensions in Commodities",
+      "condition": "In a Primary or Cycle degree bull market in a commodity.",
+      "constraint": "Extensions most commonly develop in fifth waves.",
+      "detail": "This tendency is attributed to the dramatic emotion of fear (of inflation, drought, war), which propels commodity fifth waves, as opposed to the hope that propels stock market fifth waves.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 5
+      }
+    },
+    {
+      "id": "ch6_guideline_007",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Appearance of Commodity Tops",
+      "condition": "When observing a commodity market top.",
+      "constraint": "It often looks like a stock market bottom.",
+      "detail": "This is related to the different emotions (fear vs. hope) driving the final waves in commodities versus stocks.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 5
+      }
+    },
+    {
+      "id": "ch6_guideline_008",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Commodity Extensions After Triangles",
+      "condition": "In a commodity bull market of large degree, when a triangle occurs in the fourth wave position.",
+      "constraint": "It often precedes an extended blowoff (an extended fifth wave).",
+      "detail": "This contrasts with the stock market, where post-triangle thrusts are often 'swift and short.'",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 5
+      }
+    },
+    {
+      "id": "ch6_guideline_009",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Best Patterns Emerge from Breakouts",
+      "condition": "When a commodity experiences an important long term breakout from an extended sideways base pattern.",
+      "constraint": "The best and clearest Elliott patterns are often born from this condition.",
+      "detail": "Examples cited include coffee, soybeans, sugar, gold, and silver in the 1970s.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 7
+      }
+    },
+    {
+      "id": "ch6_guideline_010",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Fibonacci Ratios in Triangle Subwaves",
+      "condition": "When analyzing the subwaves (a, b, c, d, e) of a contracting triangle.",
+      "constraint": "The legs may be related to one another by the Fibonacci ratio.",
+      "detail": "The example given is from a wheat chart where c = .618b, d = .618a, and e = .618d, reflecting the Golden Spiral.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 10
+      }
+    },
+    {
+      "id": "ch6_guideline_011",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "False Breakout in Triangles",
+      "condition": "Near the end of a triangle's progression.",
+      "constraint": "A typical 'false breakout' may occur.",
+      "detail": "An example in wheat showed this breakout was accomplished by wave 2 of the subsequent wave C, rather than the more typical wave e.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 10
+      }
+    },
+    {
+      "id": "ch6_guideline_012",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Gold's Contra-Cyclical Relationship to Stocks",
+      "condition": "When analyzing the relationship between gold and the stock market.",
+      "constraint": "Gold often moves 'contra-cyclically' to the stock market.",
+      "detail": "A reversal to the upside in gold often occurs concurrently with a turn for the worse in stocks, and vice versa. This can provide confirming evidence for a turn.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 10
+      }
+    },
+    {
+      "id": "ch6_guideline_013",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Corrective Wave Advances and Channels",
+      "condition": "During a corrective wave advance (such as a B wave).",
+      "constraint": "It often crawls upward along the lower channel line.",
+      "detail": "The example given is wave (B) of an expanded flat correction in gold in 1974.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 12
+      }
+    },
+    {
+      "id": "ch6_guideline_014",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Non-Confirmation by Related Stocks",
+      "condition": "When an asset (e.g., gold bullion) is in an advance that appears bullish.",
+      "constraint": "A lack of confirmation from related stocks (e.g., gold mining stocks) can be a warning of trouble.",
+      "detail": "In the 1974 gold rally, gold mining stocks were underperforming, refusing to confirm the bullish picture and forewarning that the advance was a corrective B wave.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 12
+      }
+    },
+    {
+      "id": "ch6_guideline_015",
+      "rule_type": "guideline",
+      "wave_type": "flat",
+      "title": "Thrust Following an Expanded Flat",
+      "condition": "After an expanded flat correction completes.",
+      "constraint": "It implies great thrust in the next wave into new high/low ground.",
+      "detail": "The A-B-C expanded flat correction in gold from 1974-1976 implied a powerful thrust in the next wave to new highs.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 13
+      }
+    },
+    {
+      "id": "ch6_guideline_016",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Contained Bull Markets in Commodities",
+      "condition": "When analyzing a bull market in a commodity.",
+      "constraint": "It can form a 'contained' bull market, one that does not necessarily develop into waves of higher and higher degree.",
+      "detail": "This is a key difference from the stock market's typical fractal progression. One cannot automatically assume a new commodity bull market is a giant third wave.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 13
+      }
+    },
+    {
+      "id": "ch6_guideline_017",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Five-Wave Sequence as a Signal",
+      "condition": "When a distinct five-wave advance, adhering to all Elliott rules, completes from a significant low.",
+      "constraint": "It should be regarded as at least an interim sell signal.",
+      "detail": "This is a fundamental application of the principle that after 5 waves in one direction, a 3-wave correction in the opposite direction is due.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 13
+      }
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Fibonacci Ratio Guideline for Commodity Bull Markets",
+      "condition": "When measuring potential targets in a commodity bull market.",
+      "constraint": "Some point within wave 4 often divides the entire rise into the Golden Section.",
+      "detail": "This can manifest in several ways, such as the length of the advance from the beginning to the peak of wave 3 being .618 times the length of wave 5 (measured from the peak of wave 3, the low of wave 4, or a point in between).",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 7
+      },
+      "id": "ch6_guideline_018"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Stock Market Correlation Statistics",
+      "condition": "When considering the movement of individual stocks relative to the general market trend.",
+      "constraint": "On average, seventy-five percent of all stocks move up with the market, and ninety percent of all stocks move down with the market.",
+      "detail": "Despite this high correlation, price movements of individual stocks are usually more erratic than those of the averages.",
+      "source": {
+        "chapter": "Chapter 6",
+        "page": 2
+      },
+      "id": "ch6_guideline_019"
+    }
+  ]
+}

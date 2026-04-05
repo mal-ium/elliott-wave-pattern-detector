@@ -1,0 +1,2282 @@
+{
+  "chapter": "Chapter 2",
+  "total_rules": 53,
+  "total_guidelines": 122,
+  "rules": [
+    {
+      "id": "ch2_guideline_001",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Alternation of Corrective Waves in an Impulse",
+      "condition": "In an impulse wave, if wave two is a sharp correction.",
+      "constraint": "Expect wave four to be a sideways correction, and vice versa.",
+      "detail": "The guideline of alternation suggests that one of the two corrective waves (2 and 4) will contain a move back to or beyond the end of the preceding impulse, and the other will not.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 1
+      }
+    },
+    {
+      "id": "ch2_rule_001",
+      "rule_type": "rule",
+      "wave_type": "corrective",
+      "title": "Sharp Correction Price Extreme",
+      "condition": "A correction is a sharp correction.",
+      "constraint": "It never includes a new price extreme, i.e., one that lies beyond the orthodox end of the preceding impulse wave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 1
+      }
+    },
+    {
+      "id": "ch2_guideline_002",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Sharp Correction Pattern",
+      "condition": "A correction is a sharp correction.",
+      "constraint": "They are almost always zigzags (single, double or triple); occasionally they are double threes that begin with a zigzag.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch2_guideline_003",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Sideways Correction Price Extreme",
+      "condition": "A correction is a sideways correction (e.g., flat, triangle, double/triple correction).",
+      "constraint": "They usually include a new price extreme, i.e., one that lies beyond the orthodox end of the preceding impulse wave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch2_guideline_004",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Lack of Alternation in Diagonals",
+      "condition": "Within a diagonal pattern.",
+      "constraint": "It does not display alternation between subwaves 2 and 4. Typically both corrections are zigzags.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch2_guideline_005",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Extension as a Form of Alternation",
+      "condition": "An extension occurs within a five-wave sequence.",
+      "constraint": "It is an expression of alternation, as the motive waves alternate their lengths.",
+      "detail": "Typically the first wave is short, the third is extended, and the fifth is short again.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch2_guideline_006",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Alternation of Extended Wave Position",
+      "condition": "Within a five-wave sequence.",
+      "constraint": "An extension, which normally occurs as wave 3, sometimes occurs as wave 1 or 5, which is another manifestation of alternation.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch2_guideline_007",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Alternation Between Waves A and B",
+      "condition": "If a large correction begins with a flat a-b-c construction for wave A.",
+      "constraint": "Expect a zigzag a-b-c formation for wave B, and vice versa.",
+      "detail": "This is sensible as a flat/zigzag combination reflects an upward bias in both subwaves, while a zigzag/flat combination reflects a downward bias.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      }
+    },
+    {
+      "id": "ch2_guideline_008",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Alternation of Complexity in Corrections",
+      "condition": "Within a large correction.",
+      "constraint": "Waves often alternate in complexity. Quite often, a simple wave A is followed by a more complex wave B, and sometimes an even more complex wave C.",
+      "detail": "The reverse order of complexity (from complex to simple) is less common.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 3
+      }
+    },
+    {
+      "id": "ch2_guideline_009",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Depth of Correction (4th Wave Territory)",
+      "condition": "A correction is occurring, especially if it is a fourth wave.",
+      "constraint": "It tends to register its maximum retracement within the span of travel of the previous fourth wave of one lesser degree, most commonly near the level of its terminus.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 4
+      }
+    },
+    {
+      "id": "ch2_guideline_010",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Depth of Correction After 1st Wave Extension",
+      "condition": "The first wave in a sequence extends.",
+      "constraint": "The correction following the fifth wave will have as a typical limit the bottom of the second wave of lesser degree.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 6
+      }
+    },
+    {
+      "id": "ch2_guideline_011",
+      "rule_type": "guideline",
+      "wave_type": "flat",
+      "title": "Shallow Flat or Triangle Corrections",
+      "condition": "A flat correction or triangle occurs, particularly if it follows an extension.",
+      "constraint": "It will occasionally fail, usually by a slim margin, to reach into the fourth wave area.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 6
+      }
+    },
+    {
+      "id": "ch2_guideline_012",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Deep Zigzag Corrections",
+      "condition": "A zigzag correction occurs.",
+      "constraint": "It will, on occasion, cut deeply and move down into the area of the second wave of lesser degree.",
+      "detail": "This almost exclusively occurs when the zigzag is itself a second wave. 'Double bottoms' are sometimes formed in this manner.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 6
+      }
+    },
+    {
+      "id": "ch2_rule_002",
+      "rule_type": "rule",
+      "wave_type": "extension",
+      "title": "Correction Target After 5th Wave Extension",
+      "condition": "The fifth wave of an advance is an extension.",
+      "constraint": "The ensuing correction will be sharp and find support at the level of the low of wave two of the extension.",
+      "detail": "The text calls this 'the most important empirically derived rule'. Sometimes the entire correction ends there, and sometimes only wave A ends there. The precision is remarkable.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 6
+      }
+    },
+    {
+      "id": "ch2_guideline_013",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Swift Retracement After 5th Wave Extension",
+      "condition": "A fifth wave extension has completed.",
+      "constraint": "They are typically followed by swift retracements.",
+      "detail": "Their occurrence is an advance warning of a dramatic reversal to a specific level.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 6
+      }
+    },
+    {
+      "id": "ch2_guideline_014",
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Wave Equality",
+      "condition": "Within a five-wave sequence.",
+      "constraint": "Two of the motive waves will tend toward equality in time and magnitude.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 7
+      }
+    },
+    {
+      "id": "ch2_guideline_015",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Equality of Non-Extended Waves",
+      "condition": "One motive wave in a five-wave sequence is an extension.",
+      "constraint": "The two non-extended waves will tend toward equality. This is especially true if the third wave is the extension.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 7
+      }
+    },
+    {
+      "id": "ch2_guideline_016",
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Fibonacci Relationship Between Motive Waves",
+      "condition": "In a five-wave sequence, if two motive waves are not equal.",
+      "constraint": "A .618 multiple is the next likely relationship between them.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 7
+      }
+    },
+    {
+      "id": "ch2_guideline_017",
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Scale for Wave Equality Measurement",
+      "condition": "When measuring for wave equality.",
+      "constraint": "For waves larger than Intermediate degree, use percentage terms. For Intermediate degree or below, arithmetic terms are usually sufficient.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 7
+      }
+    },
+    {
+      "id": "ch2_rule_003",
+      "rule_type": "rule",
+      "wave_type": "other",
+      "title": "Use Actual Print Figures for Charting",
+      "condition": "When charting for Elliott Wave analysis.",
+      "constraint": "Actual print figures must be used on all plots.",
+      "detail": "So-called 'opening' and 'theoretical intraday' figures are statistical inventions that do not reflect the averages at any particular moment.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch2_guideline_018",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Chart Timeframe Selection",
+      "condition": "When analyzing wave structures.",
+      "constraint": "Use short-term charting for fast-moving markets (e.g., impulse waves) and longer-term charts for lethargic or choppy markets (e.g., corrections).",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 8
+      }
+    },
+    {
+      "id": "ch2_guideline_019",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Use of Semilogarithmic Scale",
+      "condition": "When tracking the stock market, especially for long term plots.",
+      "constraint": "The correct method is to use semilogarithmic chart paper.",
+      "detail": "This is because the market's history is sensibly related only on a percentage basis.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch2_guideline_020",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Use of Arithmetic Scale",
+      "condition": "When tracking shorter term moves, such as hourly waves.",
+      "constraint": "Arithmetic scale is quite acceptable.",
+      "detail": "The percentage difference over short price ranges is negligible, so channeling techniques work acceptably well.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch2_guideline_021",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Impulse Wave Channeling",
+      "condition": "An impulse wave is forming.",
+      "constraint": "A parallel trend channel typically marks the upper and lower boundaries of the wave, often with dramatic precision.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch2_guideline_022",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Initial Channel for Wave 4",
+      "condition": "When wave three of an impulse ends.",
+      "constraint": "Connect the points for wave 1 and 3, then draw a parallel line touching the point for wave 2. This provides an estimated boundary for wave four.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch2_guideline_023",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Final Channel for Wave 5 (Normal)",
+      "condition": "After wave four ends, and if waves one and three are normal.",
+      "constraint": "Connect the ends of waves two and four. The upper parallel drawn from the peak of wave three most accurately forecasts the end of wave five.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 9
+      }
+    },
+    {
+      "id": "ch2_guideline_024",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Final Channel for Wave 5 (Strong Wave 3)",
+      "condition": "After wave four ends, and if wave three is abnormally strong (almost vertical).",
+      "constraint": "A parallel to the 2-4 baseline that touches the top of wave one is more useful for forecasting the end of wave five.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch2_guideline_025",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Channeling Zigzag Corrections",
+      "condition": "A zigzag correction is forming.",
+      "constraint": "They often form channels. A line connecting the start of wave A and the end of wave B, with a parallel drawn from the end of wave A, is an excellent tool for recognizing the end of wave C.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch2_guideline_026",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Volume Indication for Throw-over",
+      "condition": "A fifth wave is approaching its upper trendline.",
+      "constraint": "If volume is declining, the wave will likely meet or fall short of the line. If volume is heavy, it indicates a possible penetration of the line (a 'throw-over').",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch2_guideline_027",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Throw-over Pre-conditions",
+      "condition": "Near the point of a throw-over.",
+      "constraint": "A fourth wave of small degree may trend sideways immediately below the parallel, allowing the fifth then to break it in a final burst of volume.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch2_guideline_028",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Throw-under as a Precursor to Throw-over",
+      "condition": "A fifth wave is developing within a channel.",
+      "constraint": "A throw-over is occasionally telegraphed by a preceding 'throw-under,' either by wave 4 or by wave two of 5.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch2_guideline_029",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Throw-over Confirmation",
+      "condition": "A potential throw-over has occurred.",
+      "constraint": "It is confirmed by an immediate reversal back below the line.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      }
+    },
+    {
+      "id": "ch2_guideline_030",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Difficulty in Counting During Large Degree Throw-over",
+      "condition": "A throw-over occurs at a large degree.",
+      "constraint": "It causes difficulty in identifying the waves of smaller degree during the throw-over, as smaller degree channels are sometimes penetrated.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 12
+      }
+    },
+    {
+      "id": "ch2_guideline_031",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Use Both Arithmetic and Semilog Scales",
+      "condition": "When channeling waves.",
+      "constraint": "If the price development does not fall neatly within two parallel lines on the scale you are using, switch to the other scale. To stay on top of all developments, you should always use both.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_guideline_032",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Volume and Price Speed",
+      "condition": "In a bull market.",
+      "constraint": "Volume has a natural tendency to expand and contract with the speed of price change.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_guideline_033",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Volume at a Corrective Low",
+      "condition": "Late in a corrective phase.",
+      "constraint": "A decline in volume often indicates a decline in selling pressure. A low point in volume often coincides with a turning point in the market.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_guideline_034",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Volume in 5th vs. 3rd Wave (Below Primary)",
+      "condition": "In a normal fifth wave below Primary degree.",
+      "constraint": "Volume tends to be less than in the third wave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_rule_004",
+      "rule_type": "rule",
+      "wave_type": "extension",
+      "title": "Volume Signal for 5th Wave Extension",
+      "condition": "In an advancing fifth wave of less than Primary degree, volume is equal to or greater than that in the third wave.",
+      "constraint": "An extension of the fifth is in force.",
+      "detail": "This is an excellent warning for the rare times when both a third and a fifth wave are extended.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_guideline_035",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Volume in 5th Wave (Primary and Greater)",
+      "condition": "In an advancing fifth wave of Primary degree and greater.",
+      "constraint": "Volume tends to be higher than in the third wave.",
+      "detail": "This is due to the natural long term growth in the number of participants in bull markets.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_guideline_036",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Volume at Major Bull Market Top",
+      "condition": "At the terminal point of a bull market above Primary degree.",
+      "constraint": "Volume tends to run at an all-time high.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_guideline_037",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Volume Spike at Throw-over",
+      "condition": "At the throw-over point of a parallel trend channel line or the resistance line of a diagonal.",
+      "constraint": "Volume often spikes briefly.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 14
+      }
+    },
+    {
+      "id": "ch2_rule_005",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Right Look - Impulse vs. Correction",
+      "condition": "A five-wave sequence is observed where wave four terminates well above the top of wave one.",
+      "constraint": "The sequence must be classified as an impulse.",
+      "detail": "It is incorrect to force a clear five-wave impulse into a three-wave A-B-C count. The right overall shape is a guide to its correct internal count.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 15
+      }
+    },
+    {
+      "id": "ch2_guideline_038",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of First Waves (Basing)",
+      "condition": "A first wave is part of a 'basing' process (about 50% of cases).",
+      "constraint": "It tends to be heavily corrected by wave two.",
+      "detail": "The majority is still convinced the overall trend is down, so there is plenty of short selling.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 16
+      }
+    },
+    {
+      "id": "ch2_guideline_039",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of First Waves (Dynamic)",
+      "condition": "A first wave rises from a large base, a downside failure, or from extreme compression.",
+      "constraint": "It is dynamic and only moderately retraced.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 17
+      }
+    },
+    {
+      "id": "ch2_guideline_040",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of Second Waves",
+      "condition": "A second wave is in progress.",
+      "constraint": "It often retraces so much of wave one that investors are convinced the bear market is back. It often ends on very low volume and volatility, indicating a drying up of selling pressure.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 17
+      }
+    },
+    {
+      "id": "ch2_guideline_041",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of Third Waves",
+      "condition": "A third wave is in progress.",
+      "constraint": "They are strong, broad, and unmistakable. They usually generate the greatest volume and price movement and are the most common wave to extend. Virtually all stocks participate.",
+      "detail": "The third wave of a third wave is the most volatile point of strength in any wave sequence.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      }
+    },
+    {
+      "id": "ch2_guideline_042",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of Fourth Waves",
+      "condition": "A fourth wave is in progress.",
+      "constraint": "They are predictable in depth and form (due to alternation). They more often than not trend sideways. Lagging stocks often build their tops and begin declining during this wave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      }
+    },
+    {
+      "id": "ch2_guideline_043",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of Fifth Waves (Breadth)",
+      "condition": "A fifth wave in stocks is in progress.",
+      "constraint": "It is always less dynamic than the third wave in terms of breadth.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      }
+    },
+    {
+      "id": "ch2_guideline_044",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of Fifth Waves (Speed)",
+      "condition": "A fifth wave is in progress.",
+      "constraint": "It usually displays a slower maximum speed of price change than the third wave.",
+      "detail": "An exception is if the fifth wave itself is an extension, where the third of the fifth can exceed the speed of the main third wave.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      }
+    },
+    {
+      "id": "ch2_guideline_045",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Personality of Fifth Waves (Sentiment)",
+      "condition": "An advancing fifth wave is in progress.",
+      "constraint": "Optimism runs extremely high, despite a narrowing of breadth.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      }
+    },
+    {
+      "id": "ch2_guideline_046",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Personality of A Waves",
+      "condition": "An A wave of a bear market is in progress.",
+      "constraint": "The public is generally convinced it is just a pullback. Its structure sets the tone for the following correction: a five-wave A indicates a zigzag, while a three-wave A indicates a flat or triangle.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 19
+      }
+    },
+    {
+      "id": "ch2_guideline_047",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Personality of B Waves",
+      "condition": "A B wave is in progress.",
+      "constraint": "They are deceptive rallies ('sucker plays', 'bull traps'), are rarely technically strong (e.g., narrow breadth, non-confirmations), and are virtually always doomed to complete retracement by wave C.",
+      "detail": "X waves and D waves in expanding triangles share these characteristics. If an analyst can say, 'There is something wrong with this market,' chances are it's a B wave.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 19
+      }
+    },
+    {
+      "id": "ch2_guideline_048",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Breadth in Impulse Waves",
+      "condition": "During an impulse wave.",
+      "constraint": "Good market breadth is generally a property of the wave.",
+      "detail": "This is contrasted with corrective waves, which often lack good breadth.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_049",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Volume in Lower Degree B Waves",
+      "condition": "During a B wave of Intermediate degree or lower.",
+      "constraint": "The B wave usually shows a diminution of volume.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_050",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Volume in Higher Degree B Waves",
+      "condition": "During a B wave of Primary degree or greater.",
+      "constraint": "The B wave can display volume heavier than that which accompanied the preceding bull market.",
+      "detail": "This usually indicates wide public participation.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_051",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Character of Declining C Waves",
+      "condition": "During a declining C wave.",
+      "constraint": "They are usually devastating in their destruction.",
+      "detail": "Fear takes over and illusions held throughout waves A and B tend to evaporate.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_052",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "C Wave Properties",
+      "condition": "When identifying a C wave.",
+      "constraint": "C waves are third waves and have most of the properties of third waves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_053",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "C Wave Breadth",
+      "condition": "During a C wave.",
+      "constraint": "C waves are persistent and broad.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_054",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Character of Advancing C Waves",
+      "condition": "During an advancing C wave within an upward correction in a larger bear market.",
+      "constraint": "They are just as dynamic as declining C waves and can be mistaken for the start of a new upswing.",
+      "detail": "This is especially true since they unfold in five waves.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_055",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Volume in D Waves",
+      "condition": "During a D wave in any triangle except an expanding triangle.",
+      "constraint": "It is often accompanied by increased volume.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_056",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Nature of D Waves",
+      "condition": "When analyzing a D wave in a non-expanding triangle.",
+      "constraint": "D waves are hybrids, part corrective, yet having some characteristics of first waves.",
+      "detail": "This is because they follow C waves and are not fully retraced.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_057",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "E Wave Perception",
+      "condition": "During an E wave in a triangle.",
+      "constraint": "E waves appear to most market observers to be the dramatic kickoff of a new downtrend after a top has been built.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_058",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "News Accompanying E Waves",
+      "condition": "During an E wave.",
+      "constraint": "They almost always are accompanied by strongly supportive news.",
+      "detail": "This news supports the apparent new trend that the E wave seems to be starting.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      }
+    },
+    {
+      "id": "ch2_guideline_059",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "E Wave False Breakdown",
+      "condition": "During an E wave.",
+      "constraint": "E waves have a tendency to stage a false breakdown through the triangle boundary line.",
+      "detail": "This intensifies the bearish conviction of market participants at precisely the wrong time.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 22
+      }
+    },
+    {
+      "id": "ch2_guideline_060",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "E Wave Psychology",
+      "condition": "During an E wave.",
+      "constraint": "E waves are attended by a psychology as emotional as that of fifth waves.",
+      "detail": "This is because E waves are ending waves.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 22
+      }
+    },
+    {
+      "id": "ch2_rule_006",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave Subdivision",
+      "condition": "If a wave is an impulse.",
+      "constraint": "It must subdivide into five waves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_007",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave 1 Subdivision",
+      "condition": "If a wave is wave 1 of an impulse.",
+      "constraint": "It must subdivide into an impulse or (rarely) a diagonal.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_008",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave 3 Subdivision",
+      "condition": "If a wave is wave 3 of an impulse.",
+      "constraint": "It must subdivide into an impulse.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_009",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave 5 Subdivision",
+      "condition": "If a wave is wave 5 of an impulse.",
+      "constraint": "It must subdivide into an impulse or a diagonal.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_010",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave 2 Subdivision",
+      "condition": "If a wave is wave 2 of an impulse.",
+      "constraint": "It must subdivide into a zigzag, flat or combination.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_011",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Impulse Wave 4 Subdivision",
+      "condition": "If a wave is wave 4 of an impulse.",
+      "constraint": "It must subdivide into a zigzag, flat, triangle or combination.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_012",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Wave 2 Retracement Limit",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 2 must not move beyond the start of wave 1.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_013",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Wave 3 Price Progression",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 3 must move beyond the end of wave 1.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_014",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Wave 3 Length",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 3 is never the shortest wave among waves 1, 3, and 5.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_015",
+      "rule_type": "rule",
+      "wave_type": "impulse",
+      "title": "Wave 4 Overlap",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 4 must not move into the price territory of wave 1 (i.e., beyond the end of wave 1).",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_rule_016",
+      "rule_type": "rule",
+      "wave_type": "extension",
+      "title": "Impulse Wave Extension Limit",
+      "condition": "In an impulse wave.",
+      "constraint": "Waves 1, 3 and 5 cannot all be extended.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_guideline_061",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Guideline of Alternation",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 4 will almost always be a different corrective pattern than wave 2.",
+      "detail": "For example, if wave 2 is a simple zigzag, wave 4 will likely be a more complex pattern like a flat or triangle.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_guideline_062",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Typical Pattern for Wave 2",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 2 is usually a zigzag or zigzag combination.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_guideline_063",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Typical Pattern for Wave 4",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 4 is usually a flat, triangle or flat combination.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 24
+      }
+    },
+    {
+      "id": "ch2_guideline_064",
+      "rule_type": "guideline",
+      "wave_type": "truncation",
+      "title": "Wave 5 Truncation",
+      "condition": "In an impulse wave.",
+      "constraint": "Sometimes wave 5 does not move beyond the end of wave 3.",
+      "detail": "This formation is called a truncation.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_065",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Impulse Wave Channeling",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 5 often ends when meeting or slightly exceeding a line drawn from the end of wave 3 that is parallel to the line connecting the ends of waves 2 and 4.",
+      "detail": "This applies on either arithmetic or semilog scale.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_066",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Wave 3 Slope",
+      "condition": "In an impulse wave.",
+      "constraint": "The center of wave 3 almost always has the steepest slope of any equal period within the parent impulse.",
+      "detail": "An exception is that sometimes an early portion of wave 1 (the 'kickoff') will be steeper.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_067",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Impulse Wave Extension Tendency",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 1, 3 or 5 is usually extended.",
+      "detail": "An extension appears 'stretched' because its corrective waves are small compared to its impulse waves. It is substantially longer, and contains larger subdivisions, than the non-extended waves.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_068",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Extended Subwave Number Correspondence",
+      "condition": "When an impulse wave contains an extension.",
+      "constraint": "Often, the extended subwave is the same number (1, 3 or 5) as the parent wave.",
+      "detail": "For example, wave 3 of 3 is a common extension.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_069",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Double Extension Rarity",
+      "condition": "In an impulse wave.",
+      "constraint": "Rarely do two subwaves extend.",
+      "detail": "An exception is that it is typical for waves 3 and 5 both to extend when they are of Cycle or Supercycle degree and within a fifth wave of one degree higher.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_070",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Wave 1 Extension Rarity",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 1 is the least commonly extended wave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_071",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Wave Relationship with Extended 3rd",
+      "condition": "When wave 3 of an impulse is extended.",
+      "constraint": "Waves 1 and 5 tend to have gains related by equality or the Fibonacci ratio.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_072",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Wave Relationship with Extended 5th",
+      "condition": "When wave 5 of an impulse is extended.",
+      "constraint": "It is often in Fibonacci proportion to the net travel of waves 1 through 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_073",
+      "rule_type": "guideline",
+      "wave_type": "extension",
+      "title": "Wave Relationship with Extended 1st",
+      "condition": "When wave 1 of an impulse is extended.",
+      "constraint": "It is often in Fibonacci proportion to the net travel of waves 3 through 5.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_074",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Wave 4 Retracement Depth",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 4 typically ends when it is within the price range of subwave four of 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_guideline_075",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Wave 4 Proportion",
+      "condition": "In an impulse wave.",
+      "constraint": "Wave 4 often subdivides the entire impulse into Fibonacci proportion in time and/or price.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_017",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Subdivision",
+      "condition": "If a wave is a diagonal.",
+      "constraint": "It must subdivide into five waves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_018",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Ending Diagonal Position",
+      "condition": "If a wave is an ending diagonal.",
+      "constraint": "It must appear as wave 5 of an impulse or wave C of a zigzag or flat.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_019",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Leading Diagonal Position",
+      "condition": "If a wave is a leading diagonal.",
+      "constraint": "It must appear as wave 1 of an impulse or wave A of a zigzag.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_020",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Subwave Structure",
+      "condition": "If a wave is a diagonal.",
+      "constraint": "Waves 1, 2, 3, 4 and 5 of an ending diagonal, and waves 2 and 4 of a leading diagonal, must subdivide into zigzags.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_021",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Wave 2 Retracement Limit",
+      "condition": "In a diagonal.",
+      "constraint": "Wave 2 must not go beyond the start of wave 1.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_022",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Wave 3 Price Progression",
+      "condition": "In a diagonal.",
+      "constraint": "Wave 3 must go beyond the end of wave 1.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_023",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Wave 4 Retracement Limit",
+      "condition": "In a diagonal.",
+      "constraint": "Wave 4 must not move beyond the end of wave 2.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 25
+      }
+    },
+    {
+      "id": "ch2_rule_024",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Wave 4 Overlap",
+      "condition": "In a diagonal.",
+      "constraint": "Wave 4 must end within the price territory of wave 1.",
+      "detail": "A footnote mentions one observed exception in the Dow Jones Industrial Average.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_rule_025",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Diagonal Trendline Convergence/Divergence",
+      "condition": "In a diagonal.",
+      "constraint": "A line connecting the ends of waves 2 and 4 converges towards (contracting) or diverges from (expanding) a line connecting the ends of waves 1 and 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_rule_026",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Leading Diagonal Wave 5 Progression",
+      "condition": "In a leading diagonal.",
+      "constraint": "Wave 5 must end beyond the end of wave 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_rule_027",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Contracting Diagonal Relative Wave Lengths",
+      "condition": "In a contracting diagonal.",
+      "constraint": "Wave 3 must be shorter than wave 1, wave 4 must be shorter than wave 2, and wave 5 must be shorter than wave 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_rule_028",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Expanding Diagonal Relative Wave Lengths",
+      "condition": "In an expanding diagonal.",
+      "constraint": "Wave 3 must be longer than wave 1, wave 4 must be longer than wave 2, and wave 5 must be longer than wave 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_rule_029",
+      "rule_type": "rule",
+      "wave_type": "diagonal",
+      "title": "Expanding Diagonal Wave 5 Progression",
+      "condition": "In an expanding diagonal.",
+      "constraint": "Wave 5 must end beyond the end of wave 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_076",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Diagonal Wave 2 and 4 Retracement",
+      "condition": "In a diagonal.",
+      "constraint": "Waves 2 and 4 each usually retrace .66 to .81 of the preceding wave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_077",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Leading Diagonal Motive Wave Subdivision",
+      "condition": "In a leading diagonal.",
+      "constraint": "Waves 1, 3 and 5 usually subdivide into zigzags but sometimes appear to be impulses.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_078",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Extension After Leading Diagonal",
+      "condition": "Within an impulse, if wave 1 is a diagonal.",
+      "constraint": "Wave 3 is likely to be extended.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_079",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Diagonal Wave 5 Unlikelihood",
+      "condition": "Within an impulse, if wave 3 is not extended.",
+      "constraint": "Wave 5 is unlikely to be a diagonal.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_080",
+      "rule_type": "guideline",
+      "wave_type": "truncation",
+      "title": "Contracting Diagonal Wave 5 Truncation",
+      "condition": "In a contracting diagonal.",
+      "constraint": "Wave 5 usually ends beyond the end of wave 3, but failure to do so is called a truncation.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_081",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Contracting Diagonal Wave 5 Throw-over",
+      "condition": "In a contracting diagonal.",
+      "constraint": "Wave 5 usually ends at or slightly beyond a line that connects the ends of waves 1 and 3.",
+      "detail": "Ending beyond that line is called a throw-over.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_guideline_082",
+      "rule_type": "guideline",
+      "wave_type": "diagonal",
+      "title": "Expanding Diagonal Wave 5 Target",
+      "condition": "In an expanding diagonal.",
+      "constraint": "Wave 5 usually ends slightly before reaching a line that connects the ends of waves 1 and 3.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 26
+      }
+    },
+    {
+      "id": "ch2_rule_030",
+      "rule_type": "rule",
+      "wave_type": "zigzag",
+      "title": "Zigzag Subdivision",
+      "condition": "If a wave is a zigzag.",
+      "constraint": "It must subdivide into three waves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_031",
+      "rule_type": "rule",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave A Subdivision",
+      "condition": "If a wave is wave A of a zigzag.",
+      "constraint": "It must subdivide into an impulse or leading diagonal.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_032",
+      "rule_type": "rule",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave C Subdivision",
+      "condition": "If a wave is wave C of a zigzag.",
+      "constraint": "It must subdivide into an impulse or diagonal.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_033",
+      "rule_type": "rule",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Subdivision",
+      "condition": "If a wave is wave B of a zigzag.",
+      "constraint": "It must subdivide into a zigzag, flat, triangle or combination thereof.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_034",
+      "rule_type": "rule",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Retracement Limit",
+      "condition": "In a zigzag.",
+      "constraint": "Wave B must not move beyond the start of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_083",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave A Typical Subdivision",
+      "condition": "In a zigzag.",
+      "constraint": "Wave A almost always subdivides into an impulse.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_084",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave C Typical Subdivision",
+      "condition": "In a zigzag.",
+      "constraint": "Wave C almost always subdivides into an impulse.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_085",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave C Length vs Wave A",
+      "condition": "In a zigzag.",
+      "constraint": "Wave C is often about the same length as wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_086",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave C Progression",
+      "condition": "In a zigzag.",
+      "constraint": "Wave C almost always ends beyond the end of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_087",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Retracement Range",
+      "condition": "In a zigzag.",
+      "constraint": "Wave B typically retraces 38 to 79 percent of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_088",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Retracement (Running Triangle)",
+      "condition": "If wave B of a zigzag is a running triangle.",
+      "constraint": "It will typically retrace between 10 and 40 percent of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_089",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Retracement (Zigzag)",
+      "condition": "If wave B of a zigzag is a zigzag.",
+      "constraint": "It will typically retrace 50 to 79 percent of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_090",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Wave B Retracement (Triangle)",
+      "condition": "If wave B of a zigzag is a triangle.",
+      "constraint": "It will typically retrace 38 to 50 percent of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_091",
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Channeling",
+      "condition": "In a zigzag.",
+      "constraint": "Wave C often ends upon reaching a line drawn from the end of wave A that is parallel to a line connecting the start of wave A and the end of wave B.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_035",
+      "rule_type": "rule",
+      "wave_type": "flat",
+      "title": "Flat Subdivision",
+      "condition": "If a wave is a flat.",
+      "constraint": "It must subdivide into three waves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_036",
+      "rule_type": "rule",
+      "wave_type": "flat",
+      "title": "Flat Wave A Pattern Restriction",
+      "condition": "If a wave is wave A of a flat.",
+      "constraint": "It can never be a triangle.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_037",
+      "rule_type": "rule",
+      "wave_type": "flat",
+      "title": "Flat Wave C Subdivision",
+      "condition": "If a wave is wave C of a flat.",
+      "constraint": "It must be an impulse or a diagonal.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_038",
+      "rule_type": "rule",
+      "wave_type": "flat",
+      "title": "Flat Wave B Minimum Retracement",
+      "condition": "In a flat correction.",
+      "constraint": "Wave B must retrace at least 90 percent of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_092",
+      "rule_type": "guideline",
+      "wave_type": "flat",
+      "title": "Flat Wave B Typical Retracement",
+      "condition": "In a flat correction.",
+      "constraint": "Wave B usually retraces between 100 and 138 percent of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_093",
+      "rule_type": "guideline",
+      "wave_type": "flat",
+      "title": "Flat Wave C Typical Length",
+      "condition": "In a flat correction.",
+      "constraint": "Wave C is usually between 100 and 165 percent as long as wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_guideline_094",
+      "rule_type": "guideline",
+      "wave_type": "flat",
+      "title": "Flat Wave C Typical Progression",
+      "condition": "In a flat correction.",
+      "constraint": "Wave C usually ends beyond the end of wave A.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      }
+    },
+    {
+      "id": "ch2_rule_039",
+      "rule_type": "rule",
+      "wave_type": "flat",
+      "title": "Expanded Flat Definition",
+      "condition": "When wave B is more than 105 percent as long as wave A and wave C ends beyond the end of wave A.",
+      "constraint": "The entire formation is called an expanded flat.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_040",
+      "rule_type": "rule",
+      "wave_type": "flat",
+      "title": "Running Flat Definition",
+      "condition": "When wave B is more than 100 percent as long as wave A and wave C does not end beyond the end of wave A.",
+      "constraint": "The entire formation is called a running flat.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_041",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Triangle Subdivision",
+      "condition": "If a wave is a triangle.",
+      "constraint": "It must subdivide into five waves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_042",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Triangle Subwave Structure",
+      "condition": "In a triangle.",
+      "constraint": "At least four waves among waves A, B, C, D and E must each subdivide into a zigzag or zigzag combination.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_043",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Contracting Triangle Wave Progression",
+      "condition": "In a contracting triangle.",
+      "constraint": "Wave C must not move beyond the end of wave A, wave D must not move beyond the end of wave B, and wave E must not move beyond the end of wave C.",
+      "detail": "This results in converging trendlines.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_044",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Triangle Complex Subwave Limit",
+      "condition": "In a triangle.",
+      "constraint": "It must not have more than one complex subwave.",
+      "detail": "If it has one, it is always a zigzag combination or a triangle.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_guideline_095",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Contracting Triangle Wave C Complexity",
+      "condition": "In a contracting triangle.",
+      "constraint": "Usually, wave C subdivides into a zigzag combination that is longer lasting and contains deeper percentage retracements than each of the other subwaves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_guideline_096",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Contracting Triangle Wave D Complexity",
+      "condition": "In a contracting triangle.",
+      "constraint": "Sometimes, wave D subdivides into a zigzag combination that is longer lasting and contains deeper percentage retracements than each of the other subwaves.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_guideline_097",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Triangle Subwave Can Be a Triangle",
+      "condition": "In a triangle.",
+      "constraint": "Sometimes one of the waves, usually wave C, D or E, subdivides into a contracting or barrier triangle.",
+      "detail": "Often the effect is as if the entire triangle consisted of nine zigzags.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_guideline_098",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Running Triangle Formation",
+      "condition": "In a triangle.",
+      "constraint": "About 60 percent of the time, wave B does not end beyond the start of wave A. When it does, the triangle is called a running triangle.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_045",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Barrier Triangle Definition",
+      "condition": "If a triangle has waves B and D ending at essentially the same level.",
+      "constraint": "It is called a barrier triangle.",
+      "detail": "It has the same other characteristics as a contracting triangle.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_guideline_099",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Barrier Triangle Extension",
+      "condition": "In a barrier triangle.",
+      "constraint": "This form may not extend into a 9-wave formation.",
+      "detail": "This is an implication based on the observation that no 9-wave barrier triangles have been found.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_guideline_100",
+      "rule_type": "guideline",
+      "wave_type": "motive",
+      "title": "Post-Triangle Thrust Character",
+      "condition": "When wave 5 follows a triangle.",
+      "constraint": "It is typically either a brief, rapid movement or an exceptionally long extension.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 28
+      }
+    },
+    {
+      "id": "ch2_rule_046",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Expanding Triangle Wave Progression",
+      "condition": "In an expanding triangle.",
+      "constraint": "Wave C, D and E each moves beyond the end of the preceding same-directional subwave.",
+      "detail": "This results in diverging trendlines.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_rule_047",
+      "rule_type": "rule",
+      "wave_type": "triangle",
+      "title": "Expanding Triangle Subwave Retracement",
+      "condition": "In an expanding triangle.",
+      "constraint": "Subwaves B, C and D each retrace at least 100 percent but no more than 150 percent of the preceding subwave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_guideline_101",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Expanding Triangle Typical Subwave Retracement",
+      "condition": "In an expanding triangle.",
+      "constraint": "Subwaves B, C and D usually retrace 105 to 125 percent of the preceding subwave.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_guideline_102",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Expanding Triangle Subwave Pattern Restriction",
+      "condition": "In an expanding triangle.",
+      "constraint": "No subwave has yet been observed to subdivide into a triangle.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_rule_048",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "Combination Structure Definition",
+      "condition": "If a wave is a combination.",
+      "constraint": "It must comprise two (or three) corrective patterns separated by one (or two) corrective patterns in the opposite direction, labeled X.",
+      "detail": "The main corrective patterns are labeled W, Y, and Z.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_rule_049",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "Zigzag Combination Definition",
+      "condition": "If a combination is composed of zigzags.",
+      "constraint": "It comprises two or three zigzags and is called a double or triple zigzag.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_rule_050",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "Double Three Combination Definition",
+      "condition": "If a combination is a 'double three' flat combination.",
+      "constraint": "It comprises (in order) a zigzag and a flat, a flat and a zigzag, a flat and a flat, a zigzag and a triangle or a flat and a triangle.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_rule_051",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "Triple Three Combination Definition",
+      "condition": "If a combination is a 'triple three' flat combination.",
+      "constraint": "It comprises three flats.",
+      "detail": "This is a rare formation.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_rule_052",
+      "rule_type": "rule",
+      "wave_type": "combination",
+      "title": "Combination Pattern Substitution",
+      "condition": "When identifying corrective patterns.",
+      "constraint": "Double and triple zigzags take the place of zigzags, and double and triple threes take the place of flats and triangles.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_guideline_103",
+      "rule_type": "guideline",
+      "wave_type": "combination",
+      "title": "Expanding Triangle in Combinations",
+      "condition": "When identifying components of a combination.",
+      "constraint": "An expanding triangle has yet to be observed as a component.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_guideline_104",
+      "rule_type": "guideline",
+      "wave_type": "combination",
+      "title": "Combination Likelihood",
+      "condition": "When a zigzag or flat appears too small to be the entire wave with respect to the preceding wave.",
+      "constraint": "A combination is likely.",
+      "detail": "This also applies if it is to be wave 4 and appears too small with respect to the preceding wave 2.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 29
+      }
+    },
+    {
+      "id": "ch2_guideline_105",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Fourth Wave Retracement Depth (Lesser Degree)",
+      "condition": "During a fourth wave decline.",
+      "constraint": "It usually holds above the previous fourth wave decline of lesser degree.",
+      "detail": "The text explicitly notes that 'this rule is not steadfast,' confirming its guideline status.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 31
+      }
+    },
+    {
+      "id": "ch2_guideline_106",
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Post-Triangle Thrust Measurement (Expanding)",
+      "condition": "After a reverse symmetrical triangle (expanding triangle) formation.",
+      "constraint": "The ensuing rally should only approximate the width of the widest part of the triangle.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 31
+      }
+    },
+    {
+      "id": "ch2_guideline_107",
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Equality in Third Waves",
+      "condition": "Within third waves.",
+      "constraint": "The first and fifth subwaves tend toward equality in time and magnitude.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 31
+      }
+    },
+    {
+      "id": "ch2_guideline_108",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Identifying the Preferred Count",
+      "condition": "When analyzing the market.",
+      "constraint": "The best interpretation (preferred count) is the one that satisfies the largest number of guidelines.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 33
+      }
+    },
+    {
+      "id": "ch2_guideline_109",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Maintaining Alternate Counts",
+      "condition": "When using the Wave Principle.",
+      "constraint": "The ongoing maintenance of alternative wave counts is an essential part of using it correctly.",
+      "detail": "If the market violates the expected scenario, the alternate count becomes the new preferred count.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 33
+      }
+    },
+    {
+      "id": "ch2_guideline_110",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Investment Stance",
+      "condition": "When investing.",
+      "constraint": "Always invest with the preferred wave count.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 33
+      }
+    },
+    {
+      "id": "ch2_guideline_111",
+      "rule_type": "guideline",
+      "wave_type": "corrective",
+      "title": "Three-Wave Rally as Corrective Sign",
+      "condition": "After a low, a clear-cut three-wave rally occurs instead of a five-wave rally.",
+      "constraint": "This is the sign of an upward correction.",
+      "detail": "This can help confirm or refute the assumed status of a low or high.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 33
+      }
+    },
+    {
+      "id": "ch2_guideline_112",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Using Wave Principle for Stop Placement",
+      "condition": "When managing risk.",
+      "constraint": "The Wave Principle provides a built-in objective method for placing a stop.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 34
+      }
+    },
+    {
+      "id": "ch2_rule_053",
+      "rule_type": "rule",
+      "wave_type": "other",
+      "title": "Invalidation of a Pattern",
+      "condition": "If the market moves beyond what an apparently completed pattern allows.",
+      "constraint": "The conclusion (wave count) is wrong.",
+      "detail": "This provides an objective point to exit a position.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 34
+      }
+    },
+    {
+      "id": "ch2_guideline_113",
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Pattern Clarity and Turning Points",
+      "condition": "When an apparent jumble of market action gels into a clear picture.",
+      "constraint": "The probability that a turning point is at hand can rise to nearly 100%.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 34
+      }
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Right Look - Internal Count and Overall Shape",
+      "condition": "When classifying a wave.",
+      "constraint": "The internal count is a guide to its classification, and the right overall shape is, in turn, often a guide to its correct internal count.",
+      "detail": "This reciprocal relationship is a key part of achieving the correct 'right look' for a wave pattern.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 15
+      },
+      "id": "ch2_guideline_114"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "other",
+      "title": "Changing Timeframes for Clarity",
+      "condition": "When the wave count on a particular degree (timeframe) is confusing or unclear.",
+      "constraint": "Switch to a different degree (e.g., from hourly to daily, or daily to hourly) to find the one that is clearest.",
+      "detail": "The 'right look' may not be evident at all degrees of trend simultaneously. If a long term chart is confusing, focus on short term movements, and vice-versa.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 15
+      },
+      "id": "ch2_guideline_115"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Alternation Exception with Triangles",
+      "condition": "In an impulse wave, during alternation between waves 2 and 4.",
+      "constraint": "In rare cases, a regular triangle in the fourth wave position will take the place of a sharp correction and alternate with another type of sideways pattern in the second wave position.",
+      "detail": "A regular triangle is one that does not include a new price extreme beyond the end of the preceding impulse.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 2
+      },
+      "id": "ch2_guideline_116"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Drawing Both Potential Upper Channel Lines",
+      "condition": "When channeling an impulse wave to forecast the end of wave five.",
+      "constraint": "It may be useful to draw both potential upper boundary lines (one parallel from wave 3's peak, one parallel from wave 1's peak).",
+      "detail": "This helps alert the analyst to be attentive to wave count and volume at both potential resistance levels.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 11
+      },
+      "id": "ch2_guideline_117"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "triangle",
+      "title": "Personality of D Waves",
+      "condition": "When analyzing a D wave.",
+      "constraint": "D waves are considered 'phony' in the same manner as B waves.",
+      "detail": "They are advances within a larger corrective wave and often exhibit characteristics like narrow participation.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 21
+      },
+      "id": "ch2_guideline_118"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Fifth Wave Volume (Below Primary Degree)",
+      "condition": "In a fifth wave below Primary degree.",
+      "constraint": "Volume is usually less than in the third wave, unless the fifth wave is an extension.",
+      "detail": "An increase in volume in a fifth wave below Primary degree typically only occurs if that fifth wave extends.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      },
+      "id": "ch2_guideline_119"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Constructive Nature of 'Basing' First Waves",
+      "condition": "During a 'basing' first wave.",
+      "constraint": "The rise is technically more constructive than bear market rallies in the prior decline, often displaying a subtle increase in volume and breadth.",
+      "detail": null,
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 16
+      },
+      "id": "ch2_guideline_120"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "impulse",
+      "title": "Market Phenomena at Third-of-a-Third Waves",
+      "condition": "At the point of a third wave of a third wave.",
+      "constraint": "Such points invariably produce breakouts, 'continuation' gaps, volume expansions, exceptional breadth, major Dow Theory trend confirmations and runaway price movement.",
+      "detail": "This is the most volatile point of strength in any wave sequence.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 18
+      },
+      "id": "ch2_guideline_121"
+    },
+    {
+      "rule_type": "guideline",
+      "wave_type": "zigzag",
+      "title": "Zigzag Channel Parallelism (Observation)",
+      "condition": "In a zigzag correction.",
+      "constraint": "A line connecting the ends of waves A and C is often parallel to a line connecting the start of wave A and the end of wave B.",
+      "detail": "This is the observational basis for the related forecasting guideline for wave C's terminus.",
+      "source": {
+        "chapter": "Chapter 2: Guidelines of Wave Formation",
+        "page": 27
+      },
+      "id": "ch2_guideline_122"
+    }
+  ]
+}
